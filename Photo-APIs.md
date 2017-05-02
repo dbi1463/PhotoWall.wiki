@@ -63,12 +63,18 @@ Get photos
 ## GET /photos/:id
 Get the full size image of the photo
 
+### Path Parameters
+- `id` the photo ID
+
 ### Response
 - 200 Ok with the full size image binary data
 - 404 Not Found if the specific ID does not exist
 
 ## GET /photos/:id/thumbnail
 Get the thumbnail image of the photo
+
+### Path Parameters
+- `id` the photo ID
 
 ### Response
 - 200 Ok with the full size image binary data
