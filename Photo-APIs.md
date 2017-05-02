@@ -30,6 +30,7 @@ the image binary
     }
   }
   ```
+- 401 Unauthroized if the access token in invalid
 
 ## GET /photos
 Get photos
