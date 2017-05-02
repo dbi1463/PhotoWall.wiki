@@ -57,6 +57,7 @@ Get photos
     }]
   }
   ```
+- 401 Unauthroized if the access token in invalid
 
 ## GET /photos/:id
 Get the full size image of the photo
@@ -94,3 +95,4 @@ Get the nearby by photos
     }]
   }
   ```
+- 401 Unauthroized if the access token in invalid
